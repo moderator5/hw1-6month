@@ -1,23 +1,22 @@
-import logo from './logo.svg';
-import './App.css';
+import { useState } from "react";
+import Buttons from "./Button";
+import Num from "./Num";
+
+
+
+
 
 function App() {
+  const [num, setNum] = useState(0);
+  const [num1, setNum1] = useState('');
+  const [num2, setNum2] = useState('');
+  const [result, setResult] = useState('');
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <h1>{num}</h1>
+      <Num num={num} />
+      <Buttons setNum={setNum} num={num} setNum1={setNum1}
+       num1={num1} setNum2={setNum2} num2={num2} result={result} setResult={setResult} />
     </div>
   );
 }
